@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects - Bhanuprathap Reddy Lekkala (avahack)</title>
+  <meta name="description" content="Offensive security tools, AI offensive security labs, OpenClaw notes, and multilingual voice AI systems by Bhanuprathap Reddy Lekkala (avahack).">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.setAttribute("data-theme", saved || "dark");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">a/</span>avahack</a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="../research/index.html">Research</a>
+          <a href="index.html" aria-current="page">Projects</a>
+          <a href="../experience/index.html">Experience</a>
+          <a href="../writing/index.html">Writing</a>
+          <a href="../certifications/index.html">Certifications</a>
+          <a href="../contact/index.html">Contact</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="page-header">
+      <p class="hero-kicker">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>github.com/avahack</span>
+        <span class="sep">/</span>
+        <span>Tooling &amp; Labs</span>
+      </p>
+      <h1>Projects</h1>
+      <p class="page-lead">
+        Offensive security automation, AI/LLM testing labs, OpenClaw operational notes, and production voice AI engineering.
+      </p>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">01</span>Repositories &amp; Engineering Work</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="ai">AI Security</button>
+          <button class="filter-btn" type="button" data-filter="offensive">Offensive / AppSec</button>
+          <button class="filter-btn" type="button" data-filter="systems">AI Systems</button>
+        </div>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card" data-category="ai offensive">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/redkit" target="_blank" rel="noopener noreferrer">redkit</a>
+            </h3>
+            <span class="project-meta">Shell · Python · GitHub</span>
+          </div>
+          <p class="project-desc">
+            Modular pentest toolkit for web, network, API, LLM, mobile (APK/IPA), Active Directory, access control (IDOR/BOLA), and business-logic workflows. Features canary-based LLM checks (prompt injection, system-prompt leakage, jailbreaks, tool agency, SSRF/OOB), a local stdlib web UI with intercepting MITM proxy, OWASP coverage mapping, and fail-closed target scope enforcement.
+          </p>
+          <div class="tag-row">
+            <span class="tag">LLM Red Teaming</span>
+            <span class="tag">Web / API / AD</span>
+            <span class="tag">MITM Proxy</span>
+            <span class="tag">OWASP Mapping</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai offensive">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/ai-offensive-security-lab" target="_blank" rel="noopener noreferrer">ai-offensive-security-lab</a>
+              <span class="status-pill">In Progress</span>
+            </h3>
+            <span class="project-meta">AI Red Teaming · OpenClaw · Anthropic / Ollama</span>
+          </div>
+          <p class="project-desc">
+            Currently working on this hands-on AI offensive security lab and learning-notes repository - integrating OpenClaw with Anthropic and local Ollama models to build and test LLM, MCP, and agentic security scenarios.
+          </p>
+          <div class="tag-row">
+            <span class="tag">AI Offensive Security</span>
+            <span class="tag">LLM &amp; Agentic Lab</span>
+            <span class="tag">In Progress</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/openclaw" target="_blank" rel="noopener noreferrer">openclaw</a>
+            </h3>
+            <span class="project-meta">Claude · OpenClaw · Ollama · GitHub</span>
+          </div>
+          <p class="project-desc">
+            Practical configuration and security hygiene notes for OpenClaw and Claude setups - covering Haiku/Sonnet routing, isolated local Ollama heartbeats, cache-ttl context pruning, hard provider spend caps, and auditing community skills for CSV formula-injection risks.
+          </p>
+          <div class="tag-row">
+            <span class="tag">OpenClaw</span>
+            <span class="tag">Claude Usage</span>
+            <span class="tag">Agent Hardening</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai systems">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/ai-toy" target="_blank" rel="noopener noreferrer">ai-toy</a>
+            </h3>
+            <span class="project-meta">Python · FastAPI · Gemini / Vertex AI · GitHub</span>
+          </div>
+          <p class="project-desc">
+            End-to-end multilingual voice AI pipeline (STT, chat orchestration, TTS) built for low-latency ESP32 hardware interactions in Indian languages, incorporating RAG-based context retrieval and child-safe response guardrails.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Voice Agents</span>
+            <span class="tag">RAG &amp; Guardrails</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">ESP32</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="offensive">
+          <div class="project-top">
+            <h3 class="project-title">Custom Vulnerable Machines &amp; CTF Curriculum</h3>
+            <span class="project-meta">Linux · Windows AD · Labs</span>
+          </div>
+          <p class="project-desc">
+            Built custom vulnerable machines, Capture-the-Flag environments, and a 6-month hands-on penetration testing curriculum used to train interns and university students (DePaul, University of Maryland, NYU).
+          </p>
+          <div class="tag-row">
+            <span class="tag">CTF Authoring</span>
+            <span class="tag">Active Directory</span>
+            <span class="tag">Mentorship</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="offensive">
+          <div class="project-top">
+            <h3 class="project-title">Python + Nmap Recon Automation</h3>
+            <span class="project-meta">Python · Nmap · AWS</span>
+          </div>
+          <p class="project-desc">
+            Custom Python wrappers integrated with Nmap to automate network discovery, port scanning, and service enumeration during web, network, and AWS cloud penetration tests.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Network Recon</span>
+            <span class="tag">Python</span>
+            <span class="tag">Automation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Bhanuprathap Reddy Lekkala (avahack) · Phone available upon request</span>
+    <div class="footer-links">
+      <a class="js-copy-email" href="mailto:Lprathap66@gmail.com" data-email="Lprathap66@gmail.com">Email</a>
+      <a href="https://github.com/avahack" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/avahack/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://medium.com/@avahack" target="_blank" rel="noopener noreferrer">Medium</a>
+    </div>
+  </footer>
+
+    <button class="back-to-top no-print" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+    </svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

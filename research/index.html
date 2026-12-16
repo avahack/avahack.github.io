@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research - Bhanuprathap Reddy Lekkala (avahack)</title>
+  <meta name="description" content="Current research in AI and LLM security, AI red teaming, MCP server security, LangChain pipelines, agentic AI abuse cases, and OpenClaw / Claude hardening.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.setAttribute("data-theme", saved || "dark");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">a/</span>avahack</a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Research</a>
+          <a href="../projects/index.html">Projects</a>
+          <a href="../experience/index.html">Experience</a>
+          <a href="../writing/index.html">Writing</a>
+          <a href="../certifications/index.html">Certifications</a>
+          <a href="../contact/index.html">Contact</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="page-header">
+      <p class="hero-kicker">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>MSec-CAIS</span>
+        <span class="sep">/</span>
+        <span>AI &amp; LLM Security</span>
+      </p>
+      <h1>AI Security Research</h1>
+      <p class="page-lead">
+        My recent work focuses on offensive security for LLM-powered applications and agentic systems - applying traditional AppSec threat modeling to prompt boundaries, tool execution, MCP servers, and retrieval pipelines.
+      </p>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">01</span>Core Research Areas</h2>
+      </div>
+      <div class="research-grid">
+        <article class="research-item">
+          <h3>AI Red Teaming &amp; Guardrail Evaluation</h3>
+          <p>Testing direct and indirect prompt injection, system-prompt leakage, encoding/obfuscation bypasses, unescaped output handling, and OWASP Top 10 for LLM Applications.</p>
+        </article>
+        <article class="research-item">
+          <h3>MCP Server &amp; Tool-Agency Security</h3>
+          <p>Evaluating Model Context Protocol (MCP) servers, tool-calling authorization boundaries, excessive agency, SSRF, and out-of-band data exfiltration paths.</p>
+        </article>
+        <article class="research-item">
+          <h3>Agentic AI &amp; LangChain Workflows</h3>
+          <p>Threat modeling multi-step LangChain and RAG systems - context poisoning, cross-tenant retrieval leakage, and unsafe chaining between untrusted inputs and privileged tools.</p>
+        </article>
+        <article class="research-item">
+          <h3>OpenClaw &amp; Claude Hardening</h3>
+          <p>Integrating Anthropic and local Ollama models inside OpenClaw workflows with isolated heartbeat sessions, context pruning, spend limits, and skill-file security review.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">02</span>Active Lab &amp; Tooling Work</h2>
+      </div>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/ai-offensive-security-lab" target="_blank" rel="noopener noreferrer">ai-offensive-security-lab</a>
+              <span class="status-pill">In Progress</span>
+            </h3>
+            <span class="project-meta">OpenClaw · Anthropic · Ollama</span>
+          </div>
+          <p class="project-desc">
+            Currently building out this lab and learning-notes repository with OpenClaw, Anthropic, and local Ollama models to experiment with offensive and defensive AI security workflows.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/redkit" target="_blank" rel="noopener noreferrer">redkit - LLM Module</a>
+            </h3>
+            <span class="project-meta">./pentest.sh llm</span>
+          </div>
+          <p class="project-desc">
+            Automated canary-based probing inside redkit for prompt injection, system-prompt leakage, jailbreak resistance, unescaped output, encoding bypasses, tool agency, SSRF, and out-of-band fetch checks.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">03</span>Related Credentials &amp; Write-Ups</h2>
+      </div>
+      <ul class="writing-list">
+        <li>
+          <a class="writing-title" href="../certifications/index.html">Certified AI Security Expert (MSec-CAIS) - Modern Security (ID: vieqiayddi)</a>
+          <span class="writing-tag">2026-12-15</span>
+        </li>
+        <li>
+          <a class="writing-title" href="../certifications/index.html">OpenClaw Mastery For Everyone - LevelUp Labs (ID: ZQAGV4-CE000219)</a>
+          <span class="writing-tag">2026-12-15</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://avahack.medium.com/llm-goat-prompt-injection-970fe94871d3" target="_blank" rel="noopener noreferrer">LLM Goat - Prompt Injection</a>
+          <span class="writing-tag">Medium</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://avahack.medium.com/llm-goat-ai-vulnerability-testing-5b9bcd1017c7" target="_blank" rel="noopener noreferrer">LLM Goat (AI Vulnerability Testing)</a>
+          <span class="writing-tag">Medium</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Bhanuprathap Reddy Lekkala (avahack) · Phone available upon request</span>
+    <div class="footer-links">
+      <a class="js-copy-email" href="mailto:Lprathap66@gmail.com" data-email="Lprathap66@gmail.com">Email</a>
+      <a href="https://github.com/avahack" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/avahack/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://medium.com/@avahack" target="_blank" rel="noopener noreferrer">Medium</a>
+    </div>
+  </footer>
+
+    <button class="back-to-top no-print" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+    </svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,2 +1,281 @@
-<h1>My Portfolio</h1>
-<h2>Hello Welcome to my site</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhanuprathap Reddy Lekkala (avahack) - AppSec &amp; AI Security</title>
+  <meta name="description" content="Application Security Engineer, OSCP Penetration Tester, and Certified AI Security Expert (MSec-CAIS) focused on offensive security, LLM red teaming, MCP server security, and agentic AI systems.">
+  <meta property="og:title" content="Bhanuprathap Reddy Lekkala (avahack) - AppSec &amp; AI Security">
+  <meta property="og:description" content="Application Security Engineer (L3), OSCP, and MSec-CAIS. Offensive security across web, mobile, API, and LLM/agentic AI systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avahack.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.setAttribute("data-theme", saved || "dark");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-current="page"><span class="brand-mark">a/</span>avahack</a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="research/index.html">Research</a>
+          <a href="projects/index.html">Projects</a>
+          <a href="experience/index.html">Experience</a>
+          <a href="writing/index.html">Writing</a>
+          <a href="certifications/index.html">Certifications</a>
+          <a href="contact/index.html">Contact</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="hero-wrap">
+      <div class="hero-particles" aria-hidden="true">
+        <span class="light x1"></span>
+        <span class="light x2"></span>
+        <span class="light x3"></span>
+        <span class="light x4"></span>
+        <span class="light x5"></span>
+      </div>
+      <section class="hero">
+      <div class="hero-split">
+        <div>
+          <p class="hero-kicker">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>India</span>
+            <span class="sep">/</span>
+            <span>OSCP &amp; MSec-CAIS</span>
+            <span class="sep">/</span>
+            <span>Open to Work</span>
+          </p>
+          <h1>Bhanuprathap Reddy Lekkala</h1>
+          <p class="hero-role">Application Security Engineer · Penetration Tester · AI / LLM Red Teaming</p>
+          <p class="hero-summary">
+            OSCP-certified application security engineer with an M.S. in Cybersecurity from UMBC and hands-on penetration testing across web, mobile, API, network, and cloud. I have owned end-to-end AppSec testing across web and mobile portfolios, uncovered critical payment and business-logic vulnerabilities, and built production AI voice agents. My current research focuses on attacking and hardening LLM applications, MCP servers, LangChain pipelines, and agentic workflows.
+          </p>
+          <div class="hero-links">
+            <a class="btn-link js-copy-email" href="mailto:Lprathap66@gmail.com" data-email="Lprathap66@gmail.com" title="Click to copy email">Lprathap66@gmail.com</a>
+            <a class="btn-link" href="https://github.com/avahack" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn-link" href="https://www.linkedin.com/in/avahack/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn-link" href="https://medium.com/@avahack" target="_blank" rel="noopener noreferrer">Medium</a>
+            <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Profile snapshot">
+          <p class="hero-panel-head">Recruiter Snapshot</p>
+          <div class="panel-row">
+            <span class="panel-label">Availability</span>
+            <span class="panel-val is-open">Open to Work (Immediate)</span>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label">Recent Role</span>
+            <span class="panel-val">Application Security Engineer (L3)</span>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label">Core Credentials</span>
+            <span class="panel-val">OSCP · MSec-CAIS · Security+</span>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label">Mentorship</span>
+            <span class="panel-val">45+ Students Trained (AI &amp; Security)</span>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label">Education</span>
+            <span class="panel-val">M.S. Cybersecurity, UMBC</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">01</span>Current Focus - AI &amp; LLM Security</h2>
+        <a class="section-more" href="research/index.html">All research →</a>
+      </div>
+      <div class="research-grid">
+        <article class="research-item">
+          <h3>AI Red Teaming &amp; Guardrail Bypass</h3>
+          <p>Direct/indirect prompt injection, system-prompt extraction, encoding bypasses, unescaped output handling, and OWASP Top 10 for LLM Applications.</p>
+        </article>
+        <article class="research-item">
+          <h3>MCP Server &amp; Agentic AI Security</h3>
+          <p>Assessing Model Context Protocol (MCP) servers, Claude tool-calling boundaries, excessive agency, LangChain pipelines, and OpenClaw operational hardening.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">02</span>Selected Projects</h2>
+        <a class="section-more" href="projects/index.html">All projects →</a>
+      </div>
+      <div class="project-list two-col">
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/redkit" target="_blank" rel="noopener noreferrer">redkit</a>
+            </h3>
+            <span class="project-meta">Shell · Python · GitHub</span>
+          </div>
+          <p class="project-desc">
+            Modular pentest toolkit for web, network, API, LLM, mobile, Active Directory, access control, and business-logic workflows - including canary-based LLM testing, a local web console with MITM proxy, and fail-closed scope enforcement.
+          </p>
+          <div class="tag-row">
+            <span class="tag">LLM Red Teaming</span>
+            <span class="tag">Web / API / AD</span>
+            <span class="tag">MITM Proxy</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/ai-offensive-security-lab" target="_blank" rel="noopener noreferrer">ai-offensive-security-lab</a>
+              <span class="status-pill">In Progress</span>
+            </h3>
+            <span class="project-meta">AI Red Teaming · OpenClaw · Anthropic / Ollama</span>
+          </div>
+          <p class="project-desc">
+            Currently working on this hands-on AI offensive security lab and learning notes repository - integrating OpenClaw with Anthropic and local Ollama models to test LLM applications, MCP servers, and agentic workflows.
+          </p>
+          <div class="tag-row">
+            <span class="tag">AI Red Teaming</span>
+            <span class="tag">MCP &amp; Agents</span>
+            <span class="tag">In Progress</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/openclaw" target="_blank" rel="noopener noreferrer">openclaw</a>
+            </h3>
+            <span class="project-meta">Claude · OpenClaw · Ollama · GitHub</span>
+          </div>
+          <p class="project-desc">
+            Practical configuration and security hygiene notes for OpenClaw and Claude - covering model routing, isolated local Ollama heartbeats, cache-ttl context pruning, hard spend caps, and community skill security review.
+          </p>
+          <div class="tag-row">
+            <span class="tag">OpenClaw</span>
+            <span class="tag">Claude Usage</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">
+              <a href="https://github.com/avahack/ai-toy" target="_blank" rel="noopener noreferrer">ai-toy</a>
+            </h3>
+            <span class="project-meta">Python · FastAPI · Gemini / Vertex AI · GitHub</span>
+          </div>
+          <p class="project-desc">
+            End-to-end multilingual voice AI pipeline (STT, chat orchestration, TTS) built for low-latency ESP32 hardware interactions in Indian languages with safety guardrails and RAG context retrieval.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Voice AI</span>
+            <span class="tag">RAG &amp; Guardrails</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">03</span>Recent Role &amp; Credentials</h2>
+        <a class="section-more" href="experience/index.html">Full timeline →</a>
+      </div>
+      <div class="exp-list">
+        <article class="exp-item">
+          <div class="exp-top">
+            <h3>Application Security Engineer (L3) <span class="exp-org">· Contract / Confidential</span></h3>
+            <div class="exp-date">08/2026 - 12/2026 <span class="exp-place">· Remote · India</span></div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Handled AI security and web application security, uncovering critical payment and business-logic vulnerabilities where products and services could be ordered for free.</li>
+            <li>Developed AI voice agents that converse with customers and handle automated order taking, alongside penetration testing, SAST/DAST triage, and secure code review.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="cert-grid" style="margin-top: 20px;">
+        <div class="cert-card neutral">
+          <p class="cert-name">Certified AI Security Expert (MSec-CAIS)</p>
+          <p class="cert-issuer">Modern Security · Issued 2026-12-15 · ID: vieqiayddi</p>
+          <div class="cert-actions">
+            <a href="certifications/index.html">View credential →</a>
+          </div>
+        </div>
+        <div class="cert-card neutral">
+          <p class="cert-name">
+            <a href="https://credentials.offsec.com/885dbdb5-547d-4558-aeda-d4caae899490#acc.0KokX4J6" target="_blank" rel="noopener noreferrer">Offensive Security Certified Professional (OSCP)</a>
+          </p>
+          <p class="cert-issuer">OffSec</p>
+          <div class="cert-actions">
+            <a href="https://credentials.offsec.com/885dbdb5-547d-4558-aeda-d4caae899490#acc.0KokX4J6" target="_blank" rel="noopener noreferrer">Verify credential →</a>
+            <a href="certifications/index.html">All certifications →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">04</span>Recent Writing</h2>
+        <a class="section-more" href="writing/index.html">All articles →</a>
+      </div>
+      <ul class="writing-list">
+        <li>
+          <a class="writing-title" href="https://avahack.medium.com/llm-goat-prompt-injection-970fe94871d3" target="_blank" rel="noopener noreferrer">LLM Goat - Prompt Injection</a>
+          <span class="writing-tag">Medium · LLM Security</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://avahack.medium.com/llm-goat-ai-vulnerability-testing-5b9bcd1017c7" target="_blank" rel="noopener noreferrer">LLM Goat (AI Vulnerability Testing)</a>
+          <span class="writing-tag">Medium · OWASP LLM</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://avahack.medium.com/machines-i-solved-for-oscp-sar-69e8a4c1b5e9" target="_blank" rel="noopener noreferrer">Machines I Solved for OSCP (SAR)</a>
+          <span class="writing-tag">Medium · Pentesting</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Bhanuprathap Reddy Lekkala (avahack) · Phone available upon request</span>
+    <div class="footer-links">
+      <a class="js-copy-email" href="mailto:Lprathap66@gmail.com" data-email="Lprathap66@gmail.com">Email</a>
+      <a href="https://github.com/avahack" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/avahack/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://medium.com/@avahack" target="_blank" rel="noopener noreferrer">Medium</a>
+    </div>
+  </footer>
+
+    <button class="back-to-top no-print" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
