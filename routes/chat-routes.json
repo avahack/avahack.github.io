@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "assistant": "Blue",
+    "boss": "Bhanu (Bhanuprathap Reddy Lekkala)",
+    "mode": "pattern-matching-json-stream",
+    "inspiredBy": "https://github.com/w3cj/how-llms-work",
+    "apiKeysRequired": false
+  },
+  "welcomeGreetings": [
+    "Hey! What's going on? Ask me anything about my boss.",
+    "Hey there, how can I help today?",
+    "Hi! Curious about my boss's AI red teaming or AppSec work?",
+    "Hey! I'm Blue - drop a question and let's chat.",
+    "What's up! Want the quick rundown on my boss or his projects?",
+    "Hey visitor! Ask me about my boss's certs, tools, or recent role.",
+    "Hi there! Looking for an AI security or AppSec engineer? Ask me anything!"
+  ],
+  "suggestions": [
+    "Who is your boss?",
+    "What AI red team tools does he use?",
+    "Tell me about his AppSec L3 role",
+    "What certifications does he hold?",
+    "How can I reach Bhanu?"
+  ],
+  "routes": [
+    {
+      "intent": "greeting",
+      "keywords": ["hello", "hi", "hey", "greetings", "morning", "afternoon", "evening"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "greeting",
+        "answers": [
+          "Hey! How's it going? Feel free to ask me anything about my boss - his AI red teaming tools, AppSec background, or certs.",
+          "Hey there, how can I help? Curious about his AI security work, GitHub repos, or how to contact him?",
+          "Hi! What's going on? Ask me about my boss's recent AppSec L3 role, OSCP/MSec-CAIS certs, or projects.",
+          "Hey! Good to see you here. Drop a question about my boss's work and I'll pull up the details."
+        ],
+        "suggestedPrompts": [
+          "Who is your boss?",
+          "What AI red team tools does he use?",
+          "Tell me about his AppSec L3 role"
+        ],
+        "route": "index.html"
+      }
+    },
+    {
+      "intent": "about_avahack",
+      "keywords": ["avahack", "code name", "codename", "handle", "username", "nickname", "alias"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "about_avahack",
+        "answer": "avahack is my boss Bhanu's internet handle and code name! He uses it everywhere online across GitHub, LinkedIn, Medium, and this portfolio.",
+        "highlights": [
+          "Handle / code name: avahack",
+          "GitHub: github.com/avahack",
+          "LinkedIn: linkedin.com/in/avahack",
+          "Medium: medium.com/@avahack"
+        ],
+        "route": "index.html"
+      }
+    },
+    {
+      "intent": "about_boss",
+      "keywords": ["boss", "bhanu", "bhanuprathap", "who are you", "about him", "introduce", "summary", "profile"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "about_boss",
+        "answer": "My boss is Bhanu (Bhanuprathap Reddy Lekkala) - an OSCP-certified penetration tester and Application Security Engineer (L3) with an M.S. in Cybersecurity from UMBC, focused on AI red teaming and LLM security.",
+        "highlights": [
+          "Recent role: Contract AppSec Engineer (L3), Hybrid in India (08/2026 - 12/2026)",
+          "Certified AI Security Expert (MSec-CAIS) & OSCP",
+          "Mentored 45+ students across cybersecurity and AI security",
+          "Open to work right now (Remote or Hybrid)"
+        ],
+        "route": "index.html"
+      }
+    },
+    {
+      "intent": "ai_red_teaming",
+      "keywords": ["pyrit", "deepeval", "ragas", "nemo", "guardrail", "guardrails", "bedrock", "red team", "redteam", "llm", "mcp", "langchain", "rag", "prompt injection", "jailbreak", "openclaw", "claude", "ollama", "gateway", "observability", "ai security", "agentic", "udemy"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "ai_red_teaming",
+        "answer": "My boss spends a lot of time breaking and hardening LLM apps, AI voice agents, MCP servers, LangChain pipelines, and RAG setups.",
+        "highlights": [
+          "Red Teaming & Eval: PyRIT, DeepEval, RAGAS, redkit LLM canary checks",
+          "Guardrails: NeMo Guardrails, Guardrails AI, AWS Bedrock Guardrails",
+          "Infra: LLM Gateways & Observability, OpenClaw with Anthropic & local Ollama"
+        ],
+        "route": "research/index.html"
+      }
+    },
+    {
+      "intent": "experience",
+      "keywords": ["experience", "work", "job", "role", "appsec", "l3", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "experience",
+        "answer": "Bhanu most recently worked as a Contract Application Security Engineer (L3) from Aug to Dec 2026 in Hybrid mode in India.",
+        "highlights": [
+          "Web/mobile/API pentesting, SAST/DAST triage, and secure code reviews",
+          "Uncovered critical checkout/payment bugs where items could be ordered for free",
+          "Built AI voice agents for customer orders and tested LLMs for prompt injection & guardrail bypasses",
+          "Earlier: Co-Founder & AI Engineer at Nomo Toyz, Tutor (45+ students) at Wyzant, IT Analyst (HIPAA/PCI-DSS)"
+        ],
+        "route": "experience/index.html"
+      }
+    },
+    {
+      "intent": "certifications",
+      "keywords": ["cert", "certification", "certs", "oscp", "msec", "cais", "openclaw", "security+", "azure", "ccna", "cnss", "icsi", "fortinet", "nse", "coursera", "johns hopkins", "jhu", "verify"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "certifications",
+        "answer": "Bhanu's two main certs are MSec-CAIS and OSCP, plus seven more across AI tooling, cloud, and networking.",
+        "highlights": [
+          "Main: Certified AI Security Expert (MSec-CAIS) - Modern Security (ID: vieqiayddi)",
+          "Main: Offensive Security Certified Professional (OSCP) - OffSec",
+          "AI & Tooling: OpenClaw Mastery (ID: ZQAGV4-CE000219), Johns Hopkins AI for Cybersecurity",
+          "Core Security: Security+ ce, Azure Fundamentals, CNSS, CCNA, Fortinet NSE 1 & 2"
+        ],
+        "route": "certifications/index.html"
+      }
+    },
+    {
+      "intent": "projects",
+      "keywords": ["project", "projects", "github", "repo", "redkit", "ai-toy", "ai-offensive-security-lab", "tool", "code", "mitm"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "projects",
+        "answer": "My boss has three public GitHub repos right now and one hands-on AI security lab he's actively building.",
+        "highlights": [
+          "redkit - Modular web/API/AD/LLM pentest toolkit + local MITM console",
+          "ai-offensive-security-lab (In Progress) - AI red teaming lab with PyRIT, OpenClaw, Claude & Ollama",
+          "openclaw - OpenClaw & Claude routing, isolated local Ollama heartbeats & skill audits",
+          "ai-toy - Low-latency multilingual voice AI + RAG + safety guardrails"
+        ],
+        "route": "projects/index.html"
+      }
+    },
+    {
+      "intent": "writing",
+      "keywords": ["write", "writing", "blog", "medium", "article", "podcast", "ctf", "llm goat", "talk"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "writing",
+        "answer": "Bhanu writes on Medium about LLM security and OSCP walkthroughs, and he's also guested on a security podcast.",
+        "highlights": [
+          "Medium: LLM Goat - Prompt Injection & LLM Goat (AI Vulnerability Testing)",
+          "Medium: Machines I Solved for OSCP (SAR) & Cybersecurity Interview Questions",
+          "Podcast & Labs: The Hacker's Cache Ep. 67 + custom CTF & vulnerable machines"
+        ],
+        "route": "writing/index.html"
+      }
+    },
+    {
+      "intent": "education",
+      "keywords": ["education", "degree", "university", "umbc", "jntu", "masters", "bachelor", "school", "college", "study", "studied", "graduated"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "education",
+        "answer": "Bhanu holds a Master's in Cybersecurity from UMBC in Baltimore and a B.Tech from JNTU in India.",
+        "highlights": [
+          "M.S. in Professional Studies: Cybersecurity - UMBC (Baltimore, MD)",
+          "B.Tech in Mining Engineering - JNTU (Kakinada, India)"
+        ],
+        "route": "experience/index.html"
+      }
+    },
+    {
+      "intent": "contact",
+      "keywords": ["contact", "email", "hire", "available", "open to work", "reach", "linkedin", "phone", "location", "india", "bangalore"],
+      "response": {
+        "assistant": "Blue",
+        "intent": "contact",
+        "answer": "My boss is open to work right now (Remote or Hybrid)! Best way to reach him is email or LinkedIn.",
+        "highlights": [
+          "Email: Lprathap66@gmail.com (Phone: Available upon request)",
+          "LinkedIn: linkedin.com/in/avahack",
+          "GitHub: github.com/avahack | Medium: medium.com/@avahack"
+        ],
+        "route": "contact/index.html"
+      }
+    }
+  ],
+  "fallback": {
+    "assistant": "Blue",
+    "intent": "help",
+    "answers": [
+      "I don't have that in my notes yet! I only answer from my boss's portfolio data - for anything specific outside that, email him directly at Lprathap66@gmail.com.",
+      "Good question, though that's outside what I know! Drop my boss a quick email at Lprathap66@gmail.com and he'll be glad to answer directly.",
+      "Hmm, I'm not sure about that one! Try asking about his AI red teaming tools, AppSec role, certs, or GitHub projects - or email him at Lprathap66@gmail.com."
+    ],
+    "suggestedPrompts": [
+      "What is avahack?",
+      "Who is your boss?",
+      "What AI red team tools does he use?",
+      "Tell me about his AppSec L3 role"
+    ],
+    "route": "contact/index.html"
+  }
+}
