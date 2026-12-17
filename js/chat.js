@@ -41,6 +41,26 @@
         }
       },
       {
+        intent: "assistant_help",
+        keywords: ["how can you help", "how do you help", "what can you do", "what do you do", "what can i ask", "who are you", "help", "capabilities", "assist", "how does this work", "how do you work"],
+        response: {
+          assistant: "Blue",
+          intent: "assistant_help",
+          answers: [
+            "I'm Blue, my boss Bhanu's portfolio assistant! Ask me about his AI red teaming tools, AppSec L3 work, certifications, GitHub repos, Medium writing, or how to reach him.",
+            "I can give you the quick rundown on my boss's LLM security research, pentesting experience, OSCP and MSec-CAIS certs, open-source projects, or contact details.",
+            "Ask me anything about my boss! I can pull up details on his AI red teaming stack, recent AppSec L3 role, certifications, GitHub repos, and availability."
+          ],
+          suggestedPrompts: [
+            "Who is your boss?",
+            "What AI red team tools does he use?",
+            "Tell me about his AppSec L3 role",
+            "What certifications does he hold?"
+          ],
+          route: "index.html"
+        }
+      },
+      {
         intent: "about_avahack",
         keywords: ["avahack", "code name", "codename", "handle", "username", "nickname", "alias"],
         response: {
@@ -58,7 +78,7 @@
       },
       {
         intent: "about_boss",
-        keywords: ["boss", "bhanu", "bhanuprathap", "who are you", "about him", "introduce", "summary", "profile"],
+        keywords: ["boss", "bhanu", "bhanuprathap", "who is he", "about him", "introduce", "summary", "profile"],
         response: {
           assistant: "Blue",
           intent: "about_boss",
@@ -252,7 +272,7 @@
 
     kb.routes.forEach(function (route) {
       var score = 0;
-      var weight = route.intent === "greeting" ? 0.5 : (route.intent === "about_boss" ? 1 : 2);
+      var weight = (route.intent === "greeting" || route.intent === "assistant_help") ? 0.5 : (route.intent === "about_boss" ? 1 : 2);
       route.keywords.forEach(function (kw) {
         if (kw.indexOf(" ") !== -1) {
           if (clean.indexOf(kw) !== -1) score += 3;
