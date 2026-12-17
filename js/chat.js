@@ -300,7 +300,7 @@
     return items;
   }
 
-  var showRawJson = true;
+  var showRawJson = false;
 
   function escapeHtml(str) {
     return str
@@ -332,7 +332,7 @@
       '<div class="chat-drawer-head">' +
         '<span class="chat-drawer-title"><span class="status-dot" aria-hidden="true"></span>Blue</span>' +
         '<div class="chat-drawer-actions">' +
-          '<button class="chat-head-btn active" id="chat-json-toggle" type="button" title="Switch between JSON and plain text">{}</button>' +
+          '<button class="chat-head-btn" id="chat-json-toggle" type="button" title="Switch between plain text and JSON">{}</button>' +
           '<button class="chat-head-btn" id="chat-clear" type="button" title="Clear chat">Clear</button>' +
           '<button class="chat-head-btn" id="chat-close" type="button" aria-label="Close chat">X</button>' +
         "</div>" +
