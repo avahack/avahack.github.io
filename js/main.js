@@ -74,6 +74,48 @@
   }
 
   var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!prefersReduced) {
+    document.querySelectorAll("[data-term-animate]").forEach(function (term) {
+      var cmdEl = term.querySelector(".term-cmd-text");
+      var rows = term.querySelectorAll(".term-row");
+      var fill = term.querySelector(".term-bar-fill");
+      var foot = term.querySelector(".term-foot");
+      if (!cmdEl || rows.length === 0) return;
+
+      var fullCmd = cmdEl.textContent || "";
+      cmdEl.textContent = "";
+      if (fill) fill.style.width = "0%";
+      term.classList.add("term-animating");
+
+      var cIdx = 0;
+      function typeNextChar() {
+        if (cIdx < fullCmd.length) {
+          cIdx += 1;
+          cmdEl.textContent = fullCmd.slice(0, cIdx);
+          setTimeout(typeNextChar, 20);
+        } else {
+          revealRow(0);
+        }
+      }
+
+      function revealRow(rIdx) {
+        if (rIdx < rows.length) {
+          rows[rIdx].classList.add("is-shown");
+          if (fill) {
+            fill.style.width = Math.round(((rIdx + 1) / rows.length) * 100) + "%";
+          }
+          setTimeout(function () {
+            revealRow(rIdx + 1);
+          }, 95);
+        } else if (foot) {
+          foot.classList.add("is-shown");
+        }
+      }
+
+      setTimeout(typeNextChar, 140);
+    });
+  }
+
   if (!prefersReduced && !window.location.hash && "IntersectionObserver" in window) {
     var sections = document.querySelectorAll("main .section");
     var pending = [];

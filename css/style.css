@@ -1684,6 +1684,41 @@ h2 {
   margin: 14px 0 10px;
 }
 
+.term-bar.term-prog {
+  background: var(--border);
+  opacity: 1;
+  overflow: hidden;
+}
+
+.term-bar-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--accent);
+  opacity: 0.75;
+  transition: width 0.2s var(--ease-out);
+}
+
+.term-animating .term-row {
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.18s var(--ease-out), transform 0.18s var(--ease-out);
+}
+
+.term-animating .term-row.is-shown {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.term-animating .term-foot {
+  opacity: 0;
+  transition: opacity 0.2s var(--ease-out);
+}
+
+.term-animating .term-foot.is-shown {
+  opacity: 1;
+}
+
 .term-foot {
   margin: 0;
   color: var(--accent-bright);
