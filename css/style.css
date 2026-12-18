@@ -1069,7 +1069,7 @@ h2 {
 /* Footer & Back-to-Top (HAK3R Style) */
 .site-footer {
   border-top: 2px solid var(--border);
-  padding: 28px 24px 48px;
+  padding: 28px 24px 84px;
   max-width: var(--max-w);
   margin: 0 auto;
   display: flex;
@@ -1097,18 +1097,29 @@ h2 {
 .back-to-top {
   position: fixed;
   bottom: 20px;
-  right: 162px;
+  right: 148px;
   z-index: 60;
-  padding: 12px;
-  background: var(--accent);
-  color: #ffffff;
-  border: none;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: var(--bg);
+  color: var(--accent-bright);
+  border: 2px solid var(--border-strong);
   border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
   cursor: pointer;
   opacity: 0;
   transform: translateY(24px);
   pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+  transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out), border-color 0.2s var(--ease-out), color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
+}
+
+.back-to-top svg {
+  width: 17px;
+  height: 17px;
 }
 
 .back-to-top.visible {
@@ -1118,7 +1129,14 @@ h2 {
 }
 
 .back-to-top:hover {
-  background: var(--accent-hover);
+  border-color: var(--accent);
+  color: var(--accent-bright);
+  background: var(--accent-subtle);
+  transform: translateY(-1px);
+}
+
+.back-to-top:active {
+  transform: translateY(1px) scale(0.985);
 }
 
 /* Pattern-Matching JSON Chat Widget (w3cj/how-llms-work inspired, hak3r theme) */
@@ -1135,13 +1153,17 @@ h2 {
 
 .chat-launcher {
   appearance: none;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
   background: var(--bg);
   color: var(--accent-bright);
   border: 2px solid var(--border-strong);
   border-radius: var(--radius);
-  padding: 10px 16px;
+  padding: 0 14px;
   font-family: var(--font-mono);
-  font-size: 14.5px;
+  font-size: 14px;
+  line-height: 1;
   font-weight: 700;
   cursor: pointer;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
@@ -1860,8 +1882,9 @@ h2 {
   }
 
   .chat-launcher {
-    padding: 9px 13px;
-    font-size: 13.5px;
+    height: 36px;
+    padding: 0 12px;
+    font-size: 13px;
   }
 
   .chat-drawer {
@@ -1871,9 +1894,16 @@ h2 {
   }
 
   .back-to-top {
-    right: 146px;
+    width: 36px;
+    height: 36px;
+    right: 126px;
     bottom: 12px;
-    padding: 10px;
+    padding: 0;
+  }
+
+  .back-to-top svg {
+    width: 16px;
+    height: 16px;
   }
 }
 
