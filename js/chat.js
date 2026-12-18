@@ -30,7 +30,7 @@
           answers: [
             "Hey! How's it going? Feel free to ask me anything about my boss - his AI red teaming tools, AppSec background, or certs.",
             "Hey there, how can I help? Curious about his AI security work, GitHub repos, or how to contact him?",
-            "Hi! What's going on? Ask me about my boss's recent AppSec L3 role, OSCP/MSec-CAIS certs, or projects.",
+            "Hi! What's going on? Ask me about my boss's current AppSec L3 role, OSCP/MSec-CAIS certs, or projects.",
             "Hey! Good to see you here. Drop a question about my boss's work and I'll pull up the details."
           ],
           suggestedPrompts: [
@@ -51,7 +51,7 @@
           answers: [
             "I'm Blue, my boss Bhanu's portfolio assistant! Ask me about his AI red teaming tools, AppSec L3 work, certifications, GitHub repos, Medium writing, or how to reach him.",
             "I can give you the quick rundown on my boss's LLM security research, pentesting experience, OSCP and MSec-CAIS certs, open-source projects, or contact details.",
-            "Ask me anything about my boss! I can pull up details on his AI red teaming stack, recent AppSec L3 role, certifications, GitHub repos, and availability."
+            "Ask me anything about my boss! I can pull up details on his AI red teaming stack, current AppSec L3 role, certifications, GitHub repos, and availability."
           ],
           suggestedPrompts: [
             "Who is your boss?",
@@ -87,7 +87,7 @@
           intent: "about_boss",
           answer: "My boss is Bhanu (Bhanuprathap Reddy Lekkala) - an OSCP-certified penetration tester and Application Security Engineer (L3) with an M.S. in Cybersecurity from UMBC, focused on AI red teaming and LLM security.",
           highlights: [
-            "Recent role: Contract AppSec Engineer (L3), Hybrid in India (08/2026 - 12/2026)",
+            "Current role: Contract AppSec Engineer (L3), On-site in India (08/2026 - Present)",
             "Certified AI Security Expert (MSec-CAIS) & OSCP",
             "Mentored 45+ students across cybersecurity and AI security",
             "Open to work right now (Remote or Hybrid)"
@@ -128,11 +128,11 @@
       },
       {
         intent: "experience",
-        keywords: ["experience", "work", "job", "role", "appsec", "l3", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "pentest tools", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
+        keywords: ["experience", "work", "job", "role", "appsec", "l3", "on-site", "onsite", "present", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "pentest tools", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
         response: {
           assistant: "Blue",
           intent: "experience",
-          answer: "Bhanu most recently worked as a Contract Application Security Engineer (L3) from Aug to Dec 2026 in Hybrid mode in India.",
+          answer: "Bhanu currently works as a Contract Application Security Engineer (L3) (08/2026 - Present, On-site in India).",
           highlights: [
             "Web/mobile/API pentesting, SAST/DAST triage, and secure code reviews",
             "Uncovered critical checkout/payment bugs where items could be ordered for free",
