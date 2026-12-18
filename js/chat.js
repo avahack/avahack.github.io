@@ -417,12 +417,67 @@
     messagesEl.scrollTop = messagesEl.scrollHeight;
   }
 
+  var audioCtx = null;
+
+  function getAudioContext() {
+    if (audioCtx) return audioCtx;
+    var Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    try {
+      audioCtx = new Ctx();
+    } catch (e) {
+      audioCtx = null;
+    }
+    return audioCtx;
+  }
+
+  function triggerPopTone(ctx) {
+    try {
+      var now = ctx.currentTime;
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(540, now);
+      osc.frequency.exponentialRampToValueAtTime(840, now + 0.065);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.055, now + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.13);
+    } catch (e) {}
+  }
+
+  function playChatPopSound(fromGesture) {
+    var ctx = getAudioContext();
+    if (!ctx) return;
+    if (ctx.state === "running") {
+      triggerPopTone(ctx);
+    } else if (fromGesture && ctx.state === "suspended" && typeof ctx.resume === "function") {
+      ctx.resume().then(function () {
+        if (ctx.state === "running") triggerPopTone(ctx);
+      }).catch(function () {});
+    }
+  }
+
+  function unlockAudioOnce() {
+    var ctx = getAudioContext();
+    if (ctx && ctx.state === "suspended" && typeof ctx.resume === "function") {
+      ctx.resume().catch(function () {});
+    }
+  }
+  document.addEventListener("pointerdown", unlockAudioOnce, { once: true, passive: true });
+  document.addEventListener("keydown", unlockAudioOnce, { once: true, passive: true });
+
   function toggleChat(open) {
-    var shouldOpen = typeof open === "boolean" ? open : !drawer.classList.contains("open");
+    var wasOpen = drawer.classList.contains("open");
+    var shouldOpen = typeof open === "boolean" ? open : !wasOpen;
     drawer.classList.toggle("open", shouldOpen);
     drawer.setAttribute("aria-hidden", String(!shouldOpen));
     launcher.setAttribute("aria-expanded", String(shouldOpen));
     if (shouldOpen) {
+      if (!wasOpen) playChatPopSound(true);
       teaser.classList.add("is-hidden");
       input.focus();
     }
@@ -435,6 +490,7 @@
   setTimeout(function () {
     if (!drawer.classList.contains("open")) {
       teaser.classList.add("is-visible");
+      playChatPopSound(false);
     }
   }, 600);
 
