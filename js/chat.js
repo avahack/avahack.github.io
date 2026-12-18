@@ -418,6 +418,32 @@
   }
 
   var audioCtx = null;
+  var POP_SOUND_KEY = "blue_pop_sound_played";
+  var TEASER_DISMISSED_KEY = "blue_teaser_dismissed";
+
+  function getSessionFlag(key) {
+    try {
+      return window.sessionStorage && window.sessionStorage.getItem(key) === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function setSessionFlag(key) {
+    try {
+      if (window.sessionStorage) {
+        window.sessionStorage.setItem(key, "1");
+      }
+    } catch (e) {}
+  }
+
+  function hasPlayedPopSound() {
+    return getSessionFlag(POP_SOUND_KEY);
+  }
+
+  function markPopSoundPlayed() {
+    setSessionFlag(POP_SOUND_KEY);
+  }
 
   function getAudioContext() {
     if (audioCtx) return audioCtx;
@@ -432,6 +458,7 @@
   }
 
   function triggerPopTone(ctx) {
+    if (hasPlayedPopSound()) return;
     try {
       var now = ctx.currentTime;
       var osc = ctx.createOscillator();
@@ -446,10 +473,12 @@
       gain.connect(ctx.destination);
       osc.start(now);
       osc.stop(now + 0.13);
+      markPopSoundPlayed();
     } catch (e) {}
   }
 
   function playChatPopSound(fromGesture) {
+    if (hasPlayedPopSound()) return;
     var ctx = getAudioContext();
     if (!ctx) return;
     if (ctx.state === "running") {
@@ -462,13 +491,16 @@
   }
 
   function unlockAudioOnce() {
+    if (hasPlayedPopSound()) return;
     var ctx = getAudioContext();
     if (ctx && ctx.state === "suspended" && typeof ctx.resume === "function") {
       ctx.resume().catch(function () {});
     }
   }
-  document.addEventListener("pointerdown", unlockAudioOnce, { once: true, passive: true });
-  document.addEventListener("keydown", unlockAudioOnce, { once: true, passive: true });
+  if (!hasPlayedPopSound()) {
+    document.addEventListener("pointerdown", unlockAudioOnce, { once: true, passive: true });
+    document.addEventListener("keydown", unlockAudioOnce, { once: true, passive: true });
+  }
 
   function toggleChat(open) {
     var wasOpen = drawer.classList.contains("open");
@@ -478,6 +510,7 @@
     launcher.setAttribute("aria-expanded", String(shouldOpen));
     if (shouldOpen) {
       if (!wasOpen) playChatPopSound(true);
+      setSessionFlag(TEASER_DISMISSED_KEY);
       teaser.classList.add("is-hidden");
       input.focus();
     }
@@ -485,14 +518,17 @@
 
   teaserTextBtn.addEventListener("click", function () { toggleChat(true); });
   teaserCloseBtn.addEventListener("click", function () {
+    setSessionFlag(TEASER_DISMISSED_KEY);
     teaser.classList.add("is-hidden");
   });
-  setTimeout(function () {
-    if (!drawer.classList.contains("open")) {
-      teaser.classList.add("is-visible");
-      playChatPopSound(false);
-    }
-  }, 600);
+  if (!getSessionFlag(TEASER_DISMISSED_KEY)) {
+    setTimeout(function () {
+      if (!drawer.classList.contains("open") && !getSessionFlag(TEASER_DISMISSED_KEY)) {
+        teaser.classList.add("is-visible");
+        playChatPopSound(false);
+      }
+    }, 600);
+  }
 
   function renderCompletedBotBubble(botBubble, responseObj) {
     botBubble.innerHTML = "";
