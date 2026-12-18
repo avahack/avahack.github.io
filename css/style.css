@@ -282,9 +282,9 @@ button:focus-visible {
 
 .hero-split {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(280px, 1fr);
+  grid-template-columns: minmax(0, 1.32fr) minmax(320px, 1fr);
   gap: 36px;
-  align-items: center;
+  align-items: stretch;
 }
 
 .hero-kicker {
@@ -1560,6 +1560,31 @@ h2 {
   flex-shrink: 0;
 }
 
+.hero-term {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-term .term-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 24px;
+  font-size: 14.5px;
+  line-height: 1.75;
+}
+
+.hero-term .term-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-term .term-foot-wrap {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
 .term-bar {
   height: 3px;
   background: var(--accent);
@@ -1604,15 +1629,37 @@ h2 {
 }
 
 @media (max-width: 780px) {
-  .header-inner,
-  .container,
+  .header-inner {
+    padding: 12px 16px;
+  }
+
+  .container {
+    padding: 24px 16px 76px;
+  }
+
   .site-footer {
     padding-left: 16px;
     padding-right: 16px;
   }
 
+  .hero {
+    padding: 14px 0 32px;
+  }
+
+  .hero-split {
+    gap: 24px;
+  }
+
   .page-header {
-    padding: 22px 20px;
+    padding: 20px 18px;
+  }
+
+  .page-header-split {
+    gap: 20px;
+  }
+
+  .section {
+    padding: 32px 0 6px;
   }
 
   .research-grid,
@@ -1656,10 +1703,55 @@ h2 {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
+  .header-inner {
+    padding: 11px 14px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .container {
+    padding: 18px 14px 74px;
+  }
+
+  .btn-link {
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+
+  .page-header {
+    padding: 16px 14px;
+    border-width: 3px;
+  }
+
+  .term-head {
+    padding: 9px 12px;
+  }
+
+  .term-compact .term-body,
+  .hero-term .term-body {
+    padding: 14px 14px 16px;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  .hero-term .term-rows {
+    gap: 0;
+  }
+
   .term-compact .term-row {
     flex-wrap: wrap;
     justify-content: space-between;
+    column-gap: 10px;
+    row-gap: 2px;
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--border);
+  }
+
+  .term-compact .term-row:last-of-type {
+    border-bottom: none;
   }
 
   .term-compact .term-dots {
@@ -1668,6 +1760,37 @@ h2 {
 
   .term-compact .term-val {
     text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .term-bar {
+    margin: 12px 0 10px;
+  }
+
+  .hero-term .term-foot-wrap {
+    padding-top: 2px;
+  }
+
+  .chat-widget {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .chat-launcher {
+    padding: 9px 13px;
+    font-size: 13.5px;
+  }
+
+  .chat-drawer {
+    width: calc(100vw - 24px);
+    height: min(500px, calc(100vh - 84px));
+    height: min(500px, calc(100dvh - 84px));
+  }
+
+  .back-to-top {
+    right: 146px;
+    bottom: 12px;
+    padding: 10px;
   }
 }
 
