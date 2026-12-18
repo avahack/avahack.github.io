@@ -14,6 +14,7 @@
     ],
     suggestions: [
       "Who is your boss?",
+      "What AI tools does he use?",
       "What AI red team tools does he use?",
       "Tell me about his AppSec L3 role",
       "What certifications does he hold?",
@@ -34,6 +35,7 @@
           ],
           suggestedPrompts: [
             "Who is your boss?",
+            "What AI tools does he use?",
             "What AI red team tools does he use?",
             "Tell me about his AppSec L3 role"
           ],
@@ -53,6 +55,7 @@
           ],
           suggestedPrompts: [
             "Who is your boss?",
+            "What AI tools does he use?",
             "What AI red team tools does he use?",
             "Tell me about his AppSec L3 role",
             "What certifications does he hold?"
@@ -102,14 +105,30 @@
           highlights: [
             "Red Teaming & Eval: PyRIT, DeepEval, RAGAS, redkit LLM canary checks",
             "Guardrails: NeMo Guardrails, Guardrails AI, AWS Bedrock Guardrails",
-            "Infra: LLM Gateways & Observability, OpenClaw with Anthropic & local Ollama"
+            "Infra & Bots: LLM Gateways & Observability, OpenClaw (Telegram, WhatsApp, Discord), local Ollama & Groq"
           ],
           route: "research/index.html"
         }
       },
       {
+        intent: "ai_tools",
+        keywords: ["tools", "tool", "tooling", "comfortable", "comfortable with", "familiar", "familiar with", "stack", "tech stack", "ai tools", "ai tool", "ai tooling", "ai stack", "ai workflow", "ai workflows", "coding agent", "coding agents", "coding assistant", "codex", "claude code", "antigravity", "open claw", "openclaw", "telegram", "whatsapp", "discord", "ollama", "groq", "groq bot", "gemini", "vertex ai", "sarvam"],
+        response: {
+          assistant: "Blue",
+          intent: "ai_tools",
+          answer: "Bhanu works comfortably across AI coding agents, local model runners, and multi-channel bot setups alongside his AppSec and pentesting toolkit.",
+          highlights: [
+            "Coding & Agent Tools: Codex, Claude Code, Antigravity, Anthropic Claude, Gemini / Vertex AI",
+            "OpenClaw & Bots: Setting up OpenClaw across Telegram, WhatsApp, and Discord, plus Groq Bot",
+            "Local & Voice Models: Local Ollama inference, LangChain, and Sarvam AI",
+            "AppSec & Pentesting: Burp Suite, Nmap, Nuclei, BloodHound, Ghidra, Splunk, Wazuh"
+          ],
+          route: "experience/index.html#skills"
+        }
+      },
+      {
         intent: "experience",
-        keywords: ["experience", "work", "job", "role", "appsec", "l3", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
+        keywords: ["experience", "work", "job", "role", "appsec", "l3", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "pentest tools", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
         response: {
           assistant: "Blue",
           intent: "experience",
@@ -211,6 +230,7 @@
       suggestedPrompts: [
         "What is avahack?",
         "Who is your boss?",
+        "What AI tools does he use?",
         "What AI red team tools does he use?",
         "Tell me about his AppSec L3 role"
       ],
