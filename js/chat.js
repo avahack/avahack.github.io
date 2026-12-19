@@ -350,7 +350,7 @@
   rootEl.innerHTML =
     '<div class="chat-drawer" id="chat-drawer" role="dialog" aria-label="Blue portfolio chat" aria-hidden="true">' +
       '<div class="chat-drawer-head">' +
-        '<span class="chat-drawer-title"><span class="status-dot" aria-hidden="true"></span>Blue</span>' +
+        '<span class="chat-drawer-title">Blue</span>' +
         '<div class="chat-drawer-actions">' +
           '<button class="chat-head-btn" id="chat-json-toggle" type="button" title="Switch between plain text and JSON">{}</button>' +
           '<button class="chat-head-btn" id="chat-clear" type="button" title="Clear chat">Clear</button>' +
@@ -530,6 +530,34 @@
     }, 600);
   }
 
+  function appendLinkifiedText(parent, text) {
+    var src = String(text || "");
+    var pattern = /(Lprathap66@gmail\.com|(?:github\.com|linkedin\.com|medium\.com)\/[^\s),|]+)/gi;
+    var lastIdx = 0;
+    var match;
+    while ((match = pattern.exec(src)) !== null) {
+      if (match.index > lastIdx) {
+        parent.appendChild(document.createTextNode(src.slice(lastIdx, match.index)));
+      }
+      var token = match[0];
+      var link = document.createElement("a");
+      link.className = "chat-inline-link";
+      if (token.toLowerCase() === "lprathap66@gmail.com") {
+        link.href = "mailto:" + token;
+      } else {
+        link.href = "https://" + token;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      }
+      link.textContent = token;
+      parent.appendChild(link);
+      lastIdx = pattern.lastIndex;
+    }
+    if (lastIdx < src.length) {
+      parent.appendChild(document.createTextNode(src.slice(lastIdx)));
+    }
+  }
+
   function renderCompletedBotBubble(botBubble, responseObj) {
     botBubble.innerHTML = "";
 
@@ -541,7 +569,7 @@
     } else {
       var p = document.createElement("p");
       p.className = "chat-text";
-      p.textContent = responseObj.answer || "";
+      appendLinkifiedText(p, responseObj.answer || "");
       botBubble.appendChild(p);
 
       var bullets = collectBullets(responseObj);
@@ -550,7 +578,7 @@
         ul.className = "chat-bullets";
         bullets.forEach(function (item) {
           var li = document.createElement("li");
-          li.textContent = item;
+          appendLinkifiedText(li, item);
           ul.appendChild(li);
         });
         botBubble.appendChild(ul);

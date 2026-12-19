@@ -184,6 +184,25 @@
     return Promise.resolve();
   }
 
+  var toastEl = null;
+  var toastTimer = null;
+  function showToast(message) {
+    if (!document.body) return;
+    if (!toastEl) {
+      toastEl = document.createElement("div");
+      toastEl.className = "copy-toast no-print";
+      toastEl.setAttribute("role", "status");
+      toastEl.setAttribute("aria-live", "polite");
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = message;
+    toastEl.classList.add("is-visible");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("is-visible");
+    }, 2600);
+  }
+
   var copyEmailLinks = document.querySelectorAll(".js-copy-email");
   var feedback = document.getElementById("copy-feedback");
   copyEmailLinks.forEach(function (el) {
@@ -191,8 +210,10 @@
       e.preventDefault();
       var email = el.getAttribute("data-email") || "Lprathap66@gmail.com";
       copyText(email).then(function () {
+        var msg = "Copied to clipboard: " + email;
+        showToast(msg);
         if (feedback) {
-          feedback.textContent = "Copied to clipboard: " + email;
+          feedback.textContent = msg;
           setTimeout(function () {
             feedback.textContent = "";
           }, 2600);
@@ -200,4 +221,109 @@
       });
     });
   });
+
+  var certLinks = document.querySelectorAll('a[href*="assets/certs/"]');
+  var imageCertLinks = [];
+  certLinks.forEach(function (link) {
+    var href = link.getAttribute("href") || "";
+    if (/\.(png|jpe?g|webp)$/i.test(href)) {
+      imageCertLinks.push(link);
+    }
+  });
+
+  if (imageCertLinks.length > 0 && document.body) {
+    var lightbox = document.createElement("div");
+    lightbox.className = "cert-lightbox no-print";
+    lightbox.setAttribute("role", "dialog");
+    lightbox.setAttribute("aria-modal", "true");
+    lightbox.setAttribute("aria-label", "Certificate preview");
+    lightbox.setAttribute("aria-hidden", "true");
+
+    var dialog = document.createElement("div");
+    dialog.className = "cert-lightbox-dialog";
+
+    var lbHead = document.createElement("div");
+    lbHead.className = "cert-lightbox-head";
+
+    var lbTitle = document.createElement("span");
+    lbTitle.className = "cert-lightbox-title";
+
+    var lbActions = document.createElement("div");
+    lbActions.className = "cert-lightbox-actions";
+
+    var lbOpen = document.createElement("a");
+    lbOpen.className = "cert-lightbox-btn";
+    lbOpen.target = "_blank";
+    lbOpen.rel = "noopener noreferrer";
+    lbOpen.textContent = "Open full ↗";
+
+    var lbClose = document.createElement("button");
+    lbClose.type = "button";
+    lbClose.className = "cert-lightbox-btn";
+    lbClose.setAttribute("aria-label", "Close certificate preview");
+    lbClose.textContent = "Close";
+
+    lbActions.appendChild(lbOpen);
+    lbActions.appendChild(lbClose);
+    lbHead.appendChild(lbTitle);
+    lbHead.appendChild(lbActions);
+
+    var lbBody = document.createElement("div");
+    lbBody.className = "cert-lightbox-body";
+
+    var lbImg = document.createElement("img");
+    lbImg.className = "cert-lightbox-img";
+    lbImg.alt = "";
+
+    lbBody.appendChild(lbImg);
+    dialog.appendChild(lbHead);
+    dialog.appendChild(lbBody);
+    lightbox.appendChild(dialog);
+    document.body.appendChild(lightbox);
+
+    var lastTrigger = null;
+    function closeLightbox() {
+      if (!lightbox.classList.contains("open")) return;
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus();
+      }
+    }
+
+    function openLightbox(trigger, href, title) {
+      lastTrigger = trigger;
+      lbImg.src = href;
+      lbImg.alt = title;
+      lbTitle.textContent = title;
+      lbOpen.href = href;
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      lbClose.focus();
+    }
+
+    imageCertLinks.forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        var href = link.getAttribute("href") || "";
+        var card = link.closest ? link.closest(".cert-card") : null;
+        var nameEl = card ? card.querySelector(".cert-name") : null;
+        var title = nameEl ? nameEl.textContent.trim() : (link.getAttribute("aria-label") || "Certificate");
+        openLightbox(link, href, title);
+      });
+    });
+
+    lbClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+  }
 })();
