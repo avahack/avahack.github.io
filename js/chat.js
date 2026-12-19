@@ -85,7 +85,7 @@
         response: {
           assistant: "Blue",
           intent: "about_boss",
-          answer: "My boss is Bhanu (Bhanuprathap Reddy Lekkala) - an OSCP-certified penetration tester and Application Security Engineer (L3) with an M.S. in Cybersecurity from UMBC, focused on AI red teaming and LLM security.",
+          answer: "My boss is Bhanu (Bhanuprathap Reddy Lekkala) - an OSCP-certified penetration tester and Application Security Engineer (L3) with an M.S. in Cybersecurity from UMBC (USA), focused on AI red teaming and LLM security.",
           highlights: [
             "Current role: Contract AppSec Engineer (L3), On-site in India (08/2026 - Present)",
             "Certified AI Security Expert (MSec-CAIS) & OSCP",
@@ -112,23 +112,23 @@
       },
       {
         intent: "ai_tools",
-        keywords: ["tools", "tool", "tooling", "comfortable", "comfortable with", "familiar", "familiar with", "stack", "tech stack", "ai tools", "ai tool", "ai tooling", "ai stack", "ai workflow", "ai workflows", "coding agent", "coding agents", "coding assistant", "codex", "claude code", "antigravity", "open claw", "openclaw", "telegram", "whatsapp", "discord", "ollama", "groq", "groq bot", "gemini", "vertex ai", "sarvam"],
+        keywords: ["tools", "tool", "tooling", "comfortable", "comfortable with", "familiar", "familiar with", "stack", "tech stack", "ai tools", "ai tool", "ai tooling", "ai stack", "ai workflow", "ai workflows", "coding agent", "coding agents", "coding assistant", "codex", "claude code", "antigravity", "open claw", "openclaw", "telegram", "whatsapp", "discord", "ollama", "groq", "groq bot", "gemini", "vertex ai", "sarvam", "twilio", "plivo", "deepgram", "cartesia", "gemini hd", "hd voice", "telephony", "stt", "tts", "voice agent", "voice agents"],
         response: {
           assistant: "Blue",
           intent: "ai_tools",
-          answer: "Bhanu works comfortably across AI coding agents, local model runners, and multi-channel bot setups alongside his AppSec and pentesting toolkit.",
+          answer: "Bhanu works comfortably across AI coding agents, local model runners, multi-channel bots, and production voice AI telephony setups alongside his AppSec and pentesting toolkit.",
           highlights: [
             "Coding & Agent Tools: Codex, Claude Code, Antigravity, Anthropic Claude, Gemini / Vertex AI",
             "OpenClaw & Bots: Setting up OpenClaw across Telegram, WhatsApp, and Discord, plus Groq Bot",
-            "Local & Voice Models: Local Ollama inference, LangChain, and Sarvam AI",
-            "AppSec & Pentesting: Burp Suite, Nmap, Nuclei, BloodHound, Ghidra, Splunk, Wazuh"
+            "Voice AI & Telephony: Twilio, Plivo, Deepgram, Sarvam AI, Cartesia, Gemini HD Voice (STT/TTS eval & latency benchmarking)",
+            "Local Models & AppSec: Local Ollama, LangChain, Burp Suite, Nmap, Nuclei, BloodHound, Ghidra, Splunk, Wazuh"
           ],
           route: "experience/index.html#skills"
         }
       },
       {
         intent: "experience",
-        keywords: ["experience", "work", "job", "role", "appsec", "l3", "on-site", "onsite", "present", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "pentest tools", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
+        keywords: ["experience", "work", "job", "role", "appsec", "l3", "on-site", "onsite", "present", "hybrid", "skill", "skills", "pentest", "pentesting", "pentester", "pentest tools", "web", "mobile", "api", "sast", "dast", "nomo", "wyzant", "tutor", "mentor", "hipaa", "pci", "iso", "iso 27001", "soc2", "soc 2", "policy", "policies", "payment", "voice", "curl", "bwtech", "cyber pro", "timeline", "resume"],
         response: {
           assistant: "Blue",
           intent: "experience",
@@ -136,8 +136,8 @@
           highlights: [
             "Web/mobile/API pentesting, SAST/DAST triage, and secure code reviews",
             "Uncovered critical checkout/payment bugs where items could be ordered for free",
-            "Built AI voice agents for customer orders and tested LLMs for prompt injection & guardrail bypasses",
-            "Earlier: Co-Founder & AI Engineer at Nomo Toyz, Tutor (45+ students) at Wyzant, IT Analyst (HIPAA/PCI-DSS)"
+            "Configured AI voice calling agents (Twilio, Plivo, Deepgram, Sarvam AI, Cartesia, Gemini HD Voice) and tested LLMs for prompt injection & guardrail bypasses",
+            "Drafted security policies and supports ISO 27001 & SOC 2 readiness; earlier: Nomo Toyz, Wyzant (45+ students), Fidel Castro Legal (HIPAA/PCI-DSS)"
           ],
           route: "experience/index.html"
         }
@@ -195,9 +195,9 @@
         response: {
           assistant: "Blue",
           intent: "education",
-          answer: "Bhanu holds a Master's in Cybersecurity from UMBC in Baltimore and a B.Tech from JNTU in India.",
+          answer: "Bhanu holds a Master's in Cybersecurity from UMBC in Baltimore, MD (USA) and a B.Tech from JNTU in India.",
           highlights: [
-            "M.S. in Professional Studies: Cybersecurity - UMBC (Baltimore, MD)",
+            "M.S. in Professional Studies: Cybersecurity - UMBC (Baltimore, MD, USA)",
             "B.Tech in Mining Engineering - JNTU (Kakinada, India)"
           ],
           route: "experience/index.html"
@@ -223,9 +223,9 @@
       assistant: "Blue",
       intent: "help",
       answers: [
-        "I don't have that in my notes yet! I only answer from my boss's portfolio data - for anything specific outside that, email him directly at Lprathap66@gmail.com.",
-        "Good question, though that's outside what I know! Drop my boss a quick email at Lprathap66@gmail.com and he'll be glad to answer directly.",
-        "Hmm, I'm not sure about that one! Try asking about his AI red teaming tools, AppSec role, certs, or GitHub projects - or email him at Lprathap66@gmail.com."
+        "I don't have that in my notes yet! I only answer from my boss's portfolio data - for anything specific outside that, check out his GitHub (github.com/avahack) or reach him on LinkedIn (linkedin.com/in/avahack).",
+        "Good question, though that's outside what I know! Check out my boss's GitHub (github.com/avahack) or drop him a message on LinkedIn (linkedin.com/in/avahack) and he'll be glad to answer directly.",
+        "Hmm, I'm not sure about that one! Try asking about his AI tools, red teaming stack, AppSec role, certs, or projects - or connect on GitHub (github.com/avahack) and LinkedIn (linkedin.com/in/avahack)."
       ],
       suggestedPrompts: [
         "What is avahack?",
