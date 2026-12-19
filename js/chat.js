@@ -321,29 +321,11 @@
     return items;
   }
 
-  var showRawJson = false;
-
   function escapeHtml(str) {
     return str
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
-  }
-
-  function highlightJson(jsonText) {
-    var escaped = escapeHtml(jsonText);
-    return escaped.replace(
-      /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,
-      function (match) {
-        var cls = "json-num";
-        if (/^"/.test(match)) {
-          cls = /:$/.test(match) ? "json-key" : "json-str";
-        } else if (/true|false/.test(match)) {
-          cls = "json-bool";
-        }
-        return '<span class="' + cls + '">' + match + "</span>";
-      }
-    );
   }
 
   var rootEl = document.createElement("div");
@@ -353,7 +335,6 @@
       '<div class="chat-drawer-head">' +
         '<span class="chat-drawer-title">Blue</span>' +
         '<div class="chat-drawer-actions">' +
-          '<button class="chat-head-btn" id="chat-json-toggle" type="button" title="Switch between plain text and JSON">{}</button>' +
           '<button class="chat-head-btn" id="chat-clear" type="button" title="Clear chat">Clear</button>' +
           '<button class="chat-head-btn" id="chat-close" type="button" aria-label="Close chat">X</button>' +
         "</div>" +
@@ -382,7 +363,6 @@
   var teaserCloseBtn = document.getElementById("chat-teaser-close");
   var closeBtn = document.getElementById("chat-close");
   var clearBtn = document.getElementById("chat-clear");
-  var jsonToggle = document.getElementById("chat-json-toggle");
   var messagesEl = document.getElementById("chat-messages");
   var suggestionsEl = document.getElementById("chat-suggestions");
   var form = document.getElementById("chat-form");
@@ -562,28 +542,21 @@
   function renderCompletedBotBubble(botBubble, responseObj) {
     botBubble.innerHTML = "";
 
-    if (showRawJson) {
-      var pre = document.createElement("pre");
-      pre.className = "chat-json";
-      pre.innerHTML = highlightJson(JSON.stringify(responseObj, null, 2));
-      botBubble.appendChild(pre);
-    } else {
-      var p = document.createElement("p");
-      p.className = "chat-text";
-      appendLinkifiedText(p, responseObj.answer || "");
-      botBubble.appendChild(p);
+    var p = document.createElement("p");
+    p.className = "chat-text";
+    appendLinkifiedText(p, responseObj.answer || "");
+    botBubble.appendChild(p);
 
-      var bullets = collectBullets(responseObj);
-      if (bullets.length > 0) {
-        var ul = document.createElement("ul");
-        ul.className = "chat-bullets";
-        bullets.forEach(function (item) {
-          var li = document.createElement("li");
-          appendLinkifiedText(li, item);
-          ul.appendChild(li);
-        });
-        botBubble.appendChild(ul);
-      }
+    var bullets = collectBullets(responseObj);
+    if (bullets.length > 0) {
+      var ul = document.createElement("ul");
+      ul.className = "chat-bullets";
+      bullets.forEach(function (item) {
+        var li = document.createElement("li");
+        appendLinkifiedText(li, item);
+        ul.appendChild(li);
+      });
+      botBubble.appendChild(ul);
     }
 
     if (responseObj.route) {
@@ -628,17 +601,6 @@
     appendWelcome();
   });
 
-  jsonToggle.addEventListener("click", function () {
-    finishActiveStream();
-    showRawJson = !showRawJson;
-    jsonToggle.classList.toggle("active", showRawJson);
-    messagesEl.querySelectorAll(".chat-bubble-bot[data-intent]").forEach(function (bubble) {
-      if (bubble._responseObj) {
-        renderCompletedBotBubble(bubble, bubble._responseObj);
-      }
-    });
-  });
-
   function sendMessage(rawText) {
     var text = String(rawText || "").trim().slice(0, 500);
     if (!text) return;
@@ -673,37 +635,8 @@
     botBubble._responseObj = responseObj;
     activeStreamBubble = botBubble;
 
-    // Brief bouncing dots pause matching w3cj SSE "start" -> "word" -> "done"
+    // Brief bouncing dots pause before streaming the response words
     streamingTimer = setTimeout(function () {
-      if (showRawJson) {
-        var pre = document.createElement("pre");
-        pre.className = "chat-json";
-        botBubble.innerHTML = "";
-        botBubble.appendChild(pre);
-        var tokens = JSON.stringify(responseObj, null, 2).split(/(\s+)/);
-        var jIdx = 0;
-        var built = "";
-        function streamJson() {
-          var n = 3;
-          while (jIdx < tokens.length && n > 0) {
-            built += tokens[jIdx++];
-            n--;
-          }
-          pre.innerHTML = highlightJson(built);
-          scrollToBottom();
-          if (jIdx < tokens.length) {
-            streamingTimer = setTimeout(streamJson, 22);
-          } else {
-            streamingTimer = null;
-            activeStreamBubble = null;
-            renderCompletedBotBubble(botBubble, responseObj);
-            scrollToBottom();
-          }
-        }
-        streamJson();
-        return;
-      }
-
       botBubble.innerHTML = "";
       var p = document.createElement("p");
       p.className = "chat-text";
