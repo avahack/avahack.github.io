@@ -137,7 +137,8 @@
             "Web/mobile/API pentesting, SAST/DAST triage, and secure code reviews",
             "Uncovered critical checkout/payment bugs where items could be ordered for free",
             "Configured AI voice calling agents (Twilio, Plivo, Deepgram, Sarvam AI, Cartesia, Gemini HD Voice) and tested LLMs for prompt injection & guardrail bypasses",
-            "Drafted security policies and supports ISO 27001 & SOC 2 readiness; earlier: Nomo Toyz, Wyzant (45+ students), Fidel Castro Legal (HIPAA/PCI-DSS)"
+            "Drafted security policies and supports ISO 27001 & SOC 2 readiness (AppSec L3 role)",
+            "Earlier roles: Nomo Toyz (Co-Founder & AI), Wyzant (45+ students), and Fidel Castro Legal (IT Analyst)"
           ],
           route: "experience/index.html"
         }
