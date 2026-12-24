@@ -1,0 +1,16 @@
+{
+  "name": "Bhanuprathap Reddy Lekkala (avahack)",
+  "short_name": "avahack",
+  "description": "Application Security Engineer (L3), OSCP, and Certified AI Security Expert (MSec-CAIS) portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

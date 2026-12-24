@@ -1,0 +1,57 @@
+# Bhanuprathap Reddy Lekkala (avahack) — Full Portfolio & Technical Profile
+
+> Application Security Engineer (L3) & Security Team Lead · OSCP · Certified AI Security Expert (MSec-CAIS) · M.S. Cybersecurity (UMBC, USA)
+> Location: India (Open to Work — Immediate)
+> Email: Lprathap66@gmail.com | Web: https://avahack.github.io/ | GitHub: https://github.com/avahack | LinkedIn: https://linkedin.com/in/avahack | Medium: https://medium.com/@avahack
+
+## Summary
+OSCP-certified Application Security Engineer with an M.S. in Cybersecurity from the University of Maryland, Baltimore County (UMBC, MD, USA) and hands-on penetration testing experience across web, mobile (Android/iOS), API, network, cloud, and AI/LLM systems. Combines offensive AppSec and red teaming with production Voice AI engineering and infrastructure/network security leadership.
+
+## Current & Recent Experience
+### Application Security Engineer (L3) · Security Team Lead — Contract / Confidential (On-site, India | 08/2026 – Present)
+- Leads application security and broader cybersecurity initiatives across the organization.
+- Uncovered critical payment and business-logic vulnerabilities across web and mobile portfolios, including checkout flows allowing products and services to be ordered for free.
+- Owns manual penetration testing (scoping, exploitation, PoC reporting, developer remediation guidance, retesting), SAST/DAST triage, and secure code reviews.
+- Researched, benchmarked (STT/TTS evaluation and latency), and configured production AI voice calling agents with Twilio, Plivo, Deepgram, Sarvam AI (Indian languages), Cartesia, and Gemini HD Voice; security-tested AI voice agents and LLM features for prompt injection, guardrail bypass, and data exposure.
+- Owns infrastructure and network security planning for organizational expansion: firewall management, network segmentation, inter-office VPN connectivity, and Active Directory architecture.
+- Drafts security policies and supports ongoing ISO 27001, SOC 2 readiness, and organizational risk management.
+
+### Co-Founder & AI Engineer — Nomo Toyz (Bangalore, India | 07/2025 – 09/2026)
+- Co-founded and led technical development and operations for an AI-powered, screen-free interactive toy platform, coordinating AI architects, embedded, web, and mobile engineers, interns, and technical co-founders.
+- Built a conversational AI voice assistant with RAG context retrieval and child-safe guardrails on ESP32 hardware under embedded latency and memory constraints.
+- Evaluated open-source models and curated datasets from Hugging Face, built custom Ollama models, and benchmarked Gemini 2.5 Flash, Sarvam AI, and TTS pipelines to deliver an integrated ESP32 voice prototype at roughly ₹2,500 per unit.
+- Managed cloud infrastructure, website administration, DNS, deployments, application/infrastructure security, and intern recruitment/mentorship.
+
+### Cybersecurity Tutor & Mentor — Wyzant (Remote | 02/2022 – Present)
+- Mentored 45+ students (PhD, Master's, undergrad, bootcamp, certification) across AI/LLM security, penetration testing, CompTIA Security+, and CEH with 100% pass rates, helping students land roles at DoD, Oracle, and other organizations.
+
+### Earlier Roles
+- **Security Researcher — Cyber Pro Academy (09/2024 – 02/2025, Remote USA):** Built a 6-month penetration testing curriculum and CTF labs; researched automotive cybersecurity, malware analysis, and network security.
+- **IT Analyst — Fidel Castro Legal, LLC (02/2024 – 08/2024, Silver Spring, USA):** Handled HIPAA and PCI-DSS safeguards, endpoint hardening, and unified UDM Pro firewall/VPN architecture across two office locations.
+- **Research Fellow — Bwtech@UMBC Research and Technology Park (01/2023 – 05/2023, Baltimore, USA):** Presented cybersecurity market trends to 100+ CEOs and VCs; advised executives on ransomware and malware defense.
+- **Cybersecurity Intern — Curl Analytics (09/2021 – 01/2022, Bangalore, India):** Executed network, web, and AWS cloud pentests (20+ vulnerabilities including 4 critical) and built Python/Nmap automation.
+
+## AI & LLM Security Research Focus
+- Direct and indirect prompt injection & jailbreak testing
+- RAG pipeline security & vector store isolation
+- MCP server & agentic tool-use abuse testing
+- Guardrails evaluation & bypass testing (NVIDIA NeMo Guardrails, Guardrails AI, AWS Bedrock Guardrails)
+- Automated evaluation & red-teaming harnesses (PyRIT, DeepEval, RAGAS)
+- OpenClaw multi-channel deployment hardening (Telegram, WhatsApp, Discord) & local Ollama / Hugging Face workflows
+
+## Featured Open-Source Projects
+- `redkit` (https://github.com/avahack/redkit): Offensive security toolkit and automation helpers.
+- `ai-offensive-security-lab` (https://github.com/avahack/ai-offensive-security-lab): Labs for testing LLM prompt boundaries, RAG pipelines, and agentic tool abuse.
+- `openclaw` (https://github.com/avahack/openclaw): Operational notes and multi-channel setup/routing patterns for OpenClaw.
+- `ai-toy` (https://github.com/avahack/ai-toy): End-to-end multilingual voice AI pipeline (Python, FastAPI, Ollama, Hugging Face, Gemini/Vertex AI, ESP32) with RAG and guardrails.
+
+## Certifications
+- Certified AI Security Expert (MSec-CAIS) — Modern Security (ID: vieqiayddi)
+- Offensive Security Certified Professional (OSCP) — OffSec
+- CompTIA Security+
+- Cisco Certified Network Associate (CCNA)
+- Microsoft Azure Fundamentals (AZ-900)
+- ICSI Certified Network Security Specialist (CNSS)
+- Johns Hopkins AI Security
+- OpenClaw Mastery
+- Fortinet NSE 1 & NSE 2 Network Security Associate

@@ -1,0 +1,23 @@
+# Bhanuprathap Reddy Lekkala (avahack)
+
+> Application Security Engineer (L3), Security Team Lead, OSCP-certified Penetration Tester, and Certified AI Security Expert (MSec-CAIS) based in India (M.S. in Cybersecurity, UMBC, USA).
+
+## Core Expertise
+- **Application Security & Penetration Testing:** Web, mobile (Android/iOS), API, network, cloud, and business-logic/payment security testing, SAST/DAST triage, secure code review, and remediation guidance.
+- **AI & LLM Red Teaming:** Prompt injection (direct & indirect), jailbreaks, RAG pipeline security, MCP server & tool-agency security, guardrails (NVIDIA NeMo, Guardrails AI, AWS Bedrock), PyRIT, DeepEval, and RAGAS.
+- **Voice AI & Agentic Engineering:** Production voice calling agents (Twilio, Plivo, Deepgram, Sarvam AI, Cartesia, Gemini HD Voice), local/custom Ollama models, Hugging Face models & datasets, FastAPI, ESP32, and OpenClaw multi-channel workflows.
+- **Security Architecture & Readiness:** Firewall management, network segmentation, inter-office VPN, Active Directory planning, security policy drafting, and ISO 27001 / SOC 2 readiness.
+
+## Key Pages
+- [Home](https://avahack.github.io/): Overview, current role, featured projects, and credentials.
+- [Research](https://avahack.github.io/research/): AI & LLM security research across prompt boundaries, MCP servers, RAG, and agentic systems.
+- [Projects](https://avahack.github.io/projects/): Open-source offensive security tools, AI security labs, and voice AI pipelines.
+- [Experience](https://avahack.github.io/experience/): Full timeline including Application Security Engineer (L3) & Security Team Lead, Co-Founder & AI Engineer at Nomo Toyz, Wyzant (45+ students), Cyber Pro Academy, Fidel Castro Legal, Bwtech@UMBC, and Curl Analytics.
+- [Writing & Community](https://avahack.github.io/writing/): Medium walkthroughs on LLM security, OSCP, and cybersecurity interviews.
+- [Certifications](https://avahack.github.io/certifications/): MSec-CAIS, OSCP, CompTIA Security+, Azure Fundamentals, Cisco CCNA, CNSS, OpenClaw Mastery, and more.
+- [Contact](https://avahack.github.io/contact/): Direct email (`Lprathap66@gmail.com`), GitHub, LinkedIn, and Medium.
+
+## Profiles
+- GitHub: https://github.com/avahack
+- LinkedIn: https://linkedin.com/in/avahack
+- Medium: https://medium.com/@avahack

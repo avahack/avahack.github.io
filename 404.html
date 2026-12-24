@@ -3,8 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 - avahack</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <title>404 - Page Not Found | avahack</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
   <script>
     (function () {
@@ -14,11 +19,24 @@
   </script>
 </head>
 <body>
-  <main class="container">
-    <p class="hero-kicker">HTTP 404</p>
-    <h1>Page not found</h1>
-    <p class="hero-summary">That path doesn't exist on this site.</p>
-    <p><a class="btn-link primary" href="/">Back to home</a></p>
+  <main id="main" class="container" style="padding: 80px 0;">
+    <p class="hero-kicker">
+      <span class="hero-kicker-icon" aria-hidden="true">✿</span>
+      <span>HTTP 404</span>
+      <span class="sep">/</span>
+      <span>Route Not Found</span>
+    </p>
+    <h1>Page not found.</h1>
+    <p class="page-lead" style="margin-bottom: 24px;">
+      The URL you requested does not exist on avahack.github.io. Jump back to one of the main sections below.
+    </p>
+    <div class="hero-links">
+      <a class="btn-solid" href="/index.html">Home</a>
+      <a class="btn" href="/research/index.html">Research</a>
+      <a class="btn" href="/projects/index.html">Projects</a>
+      <a class="btn" href="/experience/index.html">Experience</a>
+      <a class="btn" href="/contact/index.html">Contact</a>
+    </div>
   </main>
 </body>
 </html>
