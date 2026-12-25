@@ -1,14 +1,14 @@
 # Bhanuprathap Reddy Lekkala (avahack) — Full Portfolio & Technical Profile
 
 > Application Security Engineer (L3) & Security Team Lead · OSCP · Certified AI Security Expert (MSec-CAIS) · M.S. Cybersecurity (UMBC, USA)
-> Location: India (Open to Work — Immediate)
+> Location: India (Open to remote security roles)
 > Email: Lprathap66@gmail.com | Web: https://avahack.github.io/ | GitHub: https://github.com/avahack | LinkedIn: https://linkedin.com/in/avahack | Medium: https://medium.com/@avahack
 
 ## Summary
 OSCP-certified Application Security Engineer with an M.S. in Cybersecurity from the University of Maryland, Baltimore County (UMBC, MD, USA) and hands-on penetration testing experience across web, mobile (Android/iOS), API, network, cloud, and AI/LLM systems. Combines offensive AppSec and red teaming with production Voice AI engineering and infrastructure/network security leadership.
 
 ## Current & Recent Experience
-### Application Security Engineer (L3) · Security Team Lead — Contract / Confidential (On-site, India | 08/2026 – Present)
+### Application Security Engineer (L3) · Security Team Lead — Confidential, Full-time (On-site, India | 08/2026 – Present)
 - Leads application security and broader cybersecurity initiatives across the organization.
 - Uncovered critical payment and business-logic vulnerabilities across web and mobile portfolios, including checkout flows allowing products and services to be ordered for free.
 - Owns manual penetration testing (scoping, exploitation, PoC reporting, developer remediation guidance, retesting), SAST/DAST triage, and secure code reviews.

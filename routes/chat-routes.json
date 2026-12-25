@@ -90,10 +90,10 @@
         "intent": "about_boss",
         "answer": "My boss is Bhanu (Bhanuprathap Reddy Lekkala) - an OSCP-certified penetration tester and Application Security Engineer (L3) with an M.S. in Cybersecurity from UMBC (USA), focused on AI red teaming and LLM security.",
         "highlights": [
-          "Current role: Contract AppSec Engineer (L3), On-site in India (08/2026 - Present)",
+          "Current role: Full-time AppSec Engineer (L3), On-site in India (08/2026 - Present)",
           "Certified AI Security Expert (MSec-CAIS) & OSCP",
           "Mentored 45+ students across cybersecurity and AI security",
-          "Open to work right now (Remote or Hybrid)"
+          "Open to remote security roles"
         ],
         "route": "index.html"
       }
@@ -135,7 +135,7 @@
       "response": {
         "assistant": "Blue",
         "intent": "experience",
-        "answer": "Bhanu currently works as a Contract Application Security Engineer (L3) & Security Team Lead (08/2026 - Present, On-site in India).",
+        "answer": "Bhanu currently works full-time as an Application Security Engineer (L3) & Security Team Lead (08/2026 - Present, On-site in India).",
         "highlights": [
           "Web/mobile/API pentesting, SAST/DAST triage, secure code reviews, and developer remediation guidance",
           "Uncovered critical checkout/payment bugs where items could be ordered for free",
@@ -213,7 +213,7 @@
       "response": {
         "assistant": "Blue",
         "intent": "contact",
-        "answer": "My boss is open to work right now (Remote or Hybrid)! Best way to reach him is email or LinkedIn.",
+        "answer": "My boss works full-time and is open to remote security roles. Best way to reach him is email or LinkedIn.",
         "highlights": [
           "Email: Lprathap66@gmail.com (Phone: Available upon request)",
           "LinkedIn: linkedin.com/in/avahack",

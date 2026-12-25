@@ -80,10 +80,10 @@
       var rows = term.querySelectorAll(".term-row");
       var fill = term.querySelector(".term-bar-fill");
       var foot = term.querySelector(".term-foot");
-      if (!cmdEl || rows.length === 0) return;
+      if (rows.length === 0) return;
 
-      var fullCmd = cmdEl.textContent || "";
-      cmdEl.textContent = "";
+      var fullCmd = cmdEl ? cmdEl.textContent : "";
+      if (cmdEl) cmdEl.textContent = "";
       if (fill) fill.style.width = "0%";
       term.classList.add("term-animating");
 

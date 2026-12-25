@@ -12,9 +12,16 @@
   <meta property="og:description" content="Application Security Engineer (L3), OSCP, and MSec-CAIS. Offensive security across web, mobile, API, and LLM/agentic AI systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://avahack.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://avahack.github.io/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bhanuprathap Reddy Lekkala (avahack), Application Security Engineer and AI/LLM Red Teamer">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bhanuprathap Reddy Lekkala (avahack) - AppSec &amp; AI Security">
   <meta name="twitter:description" content="Application Security Engineer (L3), OSCP, and MSec-CAIS. Offensive security across web, mobile, API, and LLM/agentic AI systems.">
+  <meta name="twitter:image" content="https://avahack.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Bhanuprathap Reddy Lekkala (avahack), Application Security Engineer and AI/LLM Red Teamer">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -134,12 +141,18 @@
             <span class="sep">/</span>
             <span>OSCP &amp; MSec-CAIS</span>
             <span class="sep">/</span>
-            <span>Open to Work</span>
+            <span>Open to remote security roles</span>
           </p>
           <h1>Bhanuprathap Reddy Lekkala</h1>
-          <p class="hero-role">Application Security Engineer · Penetration Tester · AI / LLM Red Teaming</p>
+          <p class="hero-role">Application Security Engineer · AI/LLM Red Teamer</p>
           <p class="hero-summary">
-            OSCP-certified application security engineer with an M.S. in Cybersecurity from UMBC (University of Maryland, Baltimore County, MD, USA) and hands-on penetration testing across web, mobile, API, network, and cloud. I have owned end-to-end AppSec testing across web and mobile portfolios, uncovered critical payment and business-logic vulnerabilities, and built production AI voice agents. My current research focuses on attacking and hardening LLM applications, MCP servers, LangChain pipelines, and agentic workflows.
+            I test and harden AI systems and the applications around them.
+          </p>
+          <p class="hero-summary">
+            In my current full-time role I lead application security: manual penetration testing of web and mobile apps, SAST and DAST triage, secure code review, and security testing of the AI voice agents I helped build, for prompt injection, guardrail bypass and data exposure. One of my findings was a server-side price and order validation flaw that let products be ordered for free.
+          </p>
+          <p class="hero-summary">
+            On the AI side I work on LLM apps, MCP servers, LangChain and RAG pipelines, and agentic workflows, using PyRIT, DeepEval and RAGAS. I built redkit, an open-source pentest toolkit with canary-based LLM checks for prompt injection, system prompt leakage, tool agency and SSRF. Before this I co-founded Nomo Toyz, where I built a multilingual voice assistant with RAG and child-safety guardrails on ESP32 hardware, so I know these systems from the builder's side too.
           </p>
           <div class="hero-links">
             <a class="btn-link js-copy-email" href="mailto:Lprathap66@gmail.com" data-email="Lprathap66@gmail.com" title="Click to copy email">Lprathap66@gmail.com</a>
@@ -150,27 +163,26 @@
           </div>
         </div>
 
-        <aside class="term-window term-compact hero-term" data-term-animate aria-label="Recruiter snapshot">
+        <aside class="term-window term-compact hero-term" data-term-animate aria-label="At a glance">
           <div class="term-head">
             <div class="term-dots-bar" aria-hidden="true">
               <span class="term-dot red"></span>
               <span class="term-dot yellow"></span>
               <span class="term-dot green"></span>
             </div>
-            <span class="term-title">recruiter-snapshot</span>
+            <span class="term-title">At a glance</span>
           </div>
           <div class="term-body">
-            <p class="term-cmd"><span class="term-prompt">$</span> <span class="term-cmd-text">whoami --snapshot</span></p>
             <div class="term-rows">
               <div class="term-row">
                 <span class="term-label">Availability</span>
                 <span class="term-dots" aria-hidden="true"></span>
-                <span class="term-status">Open to Work (Immediate)</span>
+                <span class="term-status">Open to remote security roles</span>
               </div>
               <div class="term-row">
                 <span class="term-label">Role</span>
                 <span class="term-dots" aria-hidden="true"></span>
-                <span class="term-val">Application Security Engineer (L3)</span>
+                <span class="term-val">Application Security Engineer (L3), full-time</span>
               </div>
               <div class="term-row">
                 <span class="term-label">Target</span>
@@ -200,7 +212,6 @@
             </div>
             <div class="term-foot-wrap">
               <div class="term-bar term-prog" aria-hidden="true"><span class="term-bar-fill"></span></div>
-              <p class="term-foot">status: available_now <span class="term-cursor" aria-hidden="true"></span></p>
             </div>
           </div>
         </aside>
@@ -209,7 +220,7 @@
 
     <section class="section">
       <div class="section-head">
-        <h2><span class="section-num">01</span>Current Focus - AI &amp; LLM Security</h2>
+        <h2><span class="section-num">01</span> Current Focus - AI &amp; LLM Security</h2>
         <a class="section-more" href="research/index.html">All research →</a>
       </div>
       <div class="research-grid">
@@ -226,7 +237,7 @@
 
     <section class="section">
       <div class="section-head">
-        <h2><span class="section-num">02</span>Selected Projects</h2>
+        <h2><span class="section-num">02</span> Selected Projects</h2>
         <a class="section-more" href="projects/index.html">All projects →</a>
       </div>
       <div class="project-list two-col">
@@ -235,7 +246,7 @@
             <h3 class="project-title">
               <a href="https://github.com/avahack/redkit" target="_blank" rel="noopener noreferrer">redkit</a>
             </h3>
-            <span class="project-meta">Shell · Python · GitHub</span>
+            <span class="project-meta">Shell · Python</span>
           </div>
           <p class="project-desc">
             Modular pentest toolkit for web, network, API, LLM, mobile, Active Directory, access control, and business-logic workflows - including canary-based LLM testing, a local web console with MITM proxy, and fail-closed scope enforcement.
@@ -270,7 +281,7 @@
             <h3 class="project-title">
               <a href="https://github.com/avahack/openclaw" target="_blank" rel="noopener noreferrer">openclaw</a>
             </h3>
-            <span class="project-meta">Claude · OpenClaw · Ollama · GitHub</span>
+            <span class="project-meta">Claude · OpenClaw · Ollama</span>
           </div>
           <p class="project-desc">
             Practical configuration and security hygiene notes for OpenClaw and Claude - covering model routing, isolated local Ollama heartbeats, cache-ttl context pruning, hard spend caps, and community skill security review.
@@ -286,7 +297,7 @@
             <h3 class="project-title">
               <a href="https://github.com/avahack/ai-toy" target="_blank" rel="noopener noreferrer">ai-toy</a>
             </h3>
-            <span class="project-meta">Python · FastAPI · Ollama · Hugging Face · Gemini / Vertex AI · GitHub</span>
+            <span class="project-meta">Python · FastAPI · Ollama · Hugging Face · Gemini / Vertex AI</span>
           </div>
           <p class="project-desc">
             End-to-end multilingual voice AI pipeline (STT, chat orchestration, TTS) built for low-latency ESP32 hardware interactions in Indian languages with safety guardrails and RAG context retrieval.
@@ -301,13 +312,13 @@
 
     <section class="section">
       <div class="section-head">
-        <h2><span class="section-num">03</span>Current Role &amp; Credentials</h2>
+        <h2><span class="section-num">03</span> Current Role &amp; Credentials</h2>
         <a class="section-more" href="experience/index.html">Full timeline →</a>
       </div>
       <div class="exp-list">
         <article class="exp-item">
           <div class="exp-top">
-            <h3>Application Security Engineer (L3) · Security Team Lead <span class="exp-org">· Contract / Confidential</span></h3>
+            <h3>Application Security Engineer (L3) · Security Team Lead <span class="exp-org">· Confidential · Full-time</span></h3>
             <div class="exp-date">08/2026 - Present <span class="exp-place">· On-site · India</span></div>
           </div>
           <ul class="exp-bullets">
@@ -341,32 +352,7 @@
 
     <section class="section">
       <div class="section-head">
-        <h2><span class="section-num">04</span>AI Tools &amp; Workflows</h2>
-        <a class="section-more" href="experience/index.html#skills">All skills →</a>
-      </div>
-      <div class="skills-table">
-        <div class="skill-row">
-          <span class="skill-cat">Coding &amp; Agent Tools</span>
-          <span class="skill-vals">Codex, Claude Code, Antigravity, Anthropic Claude, Gemini / Vertex AI, LangChain</span>
-        </div>
-        <div class="skill-row">
-          <span class="skill-cat">Bots &amp; Local Models</span>
-          <span class="skill-vals">OpenClaw (Telegram, WhatsApp, Discord integrations &amp; routing), Ollama (local inference), Groq / Groq Bot</span>
-        </div>
-        <div class="skill-row">
-          <span class="skill-cat">Voice AI &amp; Telephony</span>
-          <span class="skill-vals">Twilio, Plivo, Deepgram, Sarvam AI (Indian languages), Cartesia, Gemini HD Voice, STT/TTS evaluation &amp; latency benchmarking</span>
-        </div>
-        <div class="skill-row">
-          <span class="skill-cat">Red Teaming &amp; Guardrails</span>
-          <span class="skill-vals">PyRIT, DeepEval, RAGAS, NeMo Guardrails, Guardrails AI, AWS Bedrock Guardrails, LLM Gateways &amp; Observability</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2><span class="section-num">05</span>Recent Writing</h2>
+        <h2><span class="section-num">04</span> Recent Writing</h2>
         <a class="section-more" href="writing/index.html">All articles →</a>
       </div>
       <ul class="writing-list">
